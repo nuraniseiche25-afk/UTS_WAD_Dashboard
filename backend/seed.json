@@ -1,0 +1,22 @@
+[
+  {"id":1,"judul":"Laskar Pelangi","penulis":"Andrea Hirata","kategori":"Novel","stok":6},
+  {"id":2,"judul":"Bumi Manusia","penulis":"Pramoedya Ananta Toer","kategori":"Novel","stok":3},
+  {"id":3,"judul":"Negeri 5 Menara","penulis":"Ahmad Fuadi","kategori":"Novel","stok":0},
+  {"id":4,"judul":"Filosofi Teras","penulis":"Henry Manampiring","kategori":"Pengembangan Diri","stok":8},
+  {"id":5,"judul":"Atomic Habits","penulis":"James Clear","kategori":"Pengembangan Diri","stok":2},
+  {"id":6,"judul":"Sapiens","penulis":"Yuval Noah Harari","kategori":"Sejarah","stok":5},
+  {"id":7,"judul":"Clean Code","penulis":"Robert C. Martin","kategori":"Teknologi","stok":4},
+  {"id":8,"judul":"Pemrograman Python Dasar","penulis":"Rosa Ariani","kategori":"Teknologi","stok":10},
+  {"id":9,"judul":"Basis Data Praktis","penulis":"Abdul Kadir","kategori":"Teknologi","stok":1},
+  {"id":10,"judul":"Dasar-Dasar Akuntansi","penulis":"Sofyan Syafri","kategori":"Ekonomi","stok":7},
+  {"id":11,"judul":"Rich Dad Poor Dad","penulis":"Robert Kiyosaki","kategori":"Ekonomi","stok":0},
+  {"id":12,"judul":"Cantik Itu Luka","penulis":"Eka Kurniawan","kategori":"Novel","stok":3},
+  {"id":13,"judul":"Dilan 1990","penulis":"Pidi Baiq","kategori":"Novel","stok":9},
+  {"id":14,"judul":"Kalkulus Jilid 1","penulis":"Purcell","kategori":"Sains","stok":4},
+  {"id":15,"judul":"Fisika Dasar","penulis":"Halliday","kategori":"Sains","stok":2},
+  {"id":16,"judul":"Sejarah Indonesia Modern","penulis":"M.C. Ricklefs","kategori":"Sejarah","stok":6},
+  {"id":17,"judul":"Hujan","penulis":"Tere Liye","kategori":"Novel","stok":5},
+  {"id":18,"judul":"Psikologi Komunikasi","penulis":"Jalaluddin Rakhmat","kategori":"Psikologi","stok":3},
+  {"id":19,"judul":"Man's Search for Meaning","penulis":"Viktor Frankl","kategori":"Psikologi","stok":0},
+  {"id":20,"judul":"Pengantar Sistem Informasi","penulis":"Jogiyanto","kategori":"Teknologi","stok":12}
+]
